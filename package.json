@@ -1,0 +1,23 @@
+{
+  "name": "opencode-go-qwen-cache-fix",
+  "version": "1.0.0",
+  "description": "Pi extension that enables prompt caching for Qwen models through OpenCode Go by using Anthropic-style cache_control markers.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "opencode-go",
+    "qwen",
+    "prompt-caching"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./extensions/opencode-go-qwen-cache-fix.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
